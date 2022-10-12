@@ -6,4 +6,5 @@ With the previous version being too large, a rough re-drafting of the arena was 
 
 # Graybox Based on Outline
 Based on this outline, a graybox of the level was constructed. It is about 1/3rd the size of the original.
-![Graybox1](https://user-images.githubusercontent.com/71472849/195053147-6febf45a-61d8-44d5-944d-42d924b725e1.png)
+![photo_2022-10-11_20-30-26](https://user-images.githubusercontent.com/71472849/195228325-ba282b44-3273-4b63-935a-9b72a016c467.jpg)
+
