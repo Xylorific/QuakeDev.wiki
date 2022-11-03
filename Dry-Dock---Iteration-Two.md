@@ -21,6 +21,7 @@ View from Ship Interior:
 ![image](https://user-images.githubusercontent.com/71472849/199833441-b2606c50-a67d-4838-95dd-f5bc9f0d2d80.png)
 
 View from Warehouse Interior:
+
 ![image](https://user-images.githubusercontent.com/71472849/199832658-4922c473-26bf-496a-8c90-49c57f6f920a.png)
 
 There is a basement level of verticality on the map. This area was added to give players who fall into the center a safe place to escape to. These zones where also had ammo and health pick ups placed within them to encourage players to walk through at least once.
