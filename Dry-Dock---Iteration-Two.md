@@ -1,6 +1,6 @@
 Through attempting to load the maps onto the school server, I was told that the maps where "too large." Ultimately though, I believe the issue was an excessive amount of non-whole integer vectors making up the scene. Unaware of the cause of the issue at the time, I had gradually move assets from one map to another, outright getting rid of entire sections. The main form of feedback I got this week was from my teacher. I was mainly told my map was too large and that the ship and warehouse needed more going on.
 
-Here is my second iteration. 
+Here is my second iteration:
 
 ![image](https://user-images.githubusercontent.com/71472849/199831657-bac6b070-f9a2-4ed8-8693-70a312bba9de.png)
 ![image](https://user-images.githubusercontent.com/71472849/199831823-050c6500-d264-4a82-9386-994aa56c1d90.png)
