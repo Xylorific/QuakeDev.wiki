@@ -4,6 +4,7 @@ Here is my second iteration.
 
 ![image](https://user-images.githubusercontent.com/71472849/199831657-bac6b070-f9a2-4ed8-8693-70a312bba9de.png)
 ![image](https://user-images.githubusercontent.com/71472849/199831823-050c6500-d264-4a82-9386-994aa56c1d90.png)
+![image](https://user-images.githubusercontent.com/71472849/199832658-4922c473-26bf-496a-8c90-49c57f6f920a.png)
 
 Though it is significantly smaller, there is a greater degree of verticality. This was done with the intention of getting players to have conflict at revolving around the 3rd floor Crane and Warehouse, the areas with the greatest line of sight on the map.
 
@@ -21,8 +22,8 @@ View from Ship Interior:
 ![image](https://user-images.githubusercontent.com/71472849/199833441-b2606c50-a67d-4838-95dd-f5bc9f0d2d80.png)
 
 View from Warehouse Interior:
+![image](https://user-images.githubusercontent.com/71472849/199835476-af37565d-4fd1-4799-8499-836d36269885.png)
 
-![image](https://user-images.githubusercontent.com/71472849/199832658-4922c473-26bf-496a-8c90-49c57f6f920a.png)
 
 There is a basement level of verticality on the map. This area was added to give players who fall into the center a safe place to escape to. These zones where also had ammo and health pick ups placed within them to encourage players to walk through at least once.
 
