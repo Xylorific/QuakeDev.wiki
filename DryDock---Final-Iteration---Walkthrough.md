@@ -11,6 +11,8 @@ Creating this map was a highly iterative process with several factors that neede
 The next major consideration was in the item placement throughout the map. To encourage bringing players to the center of the map, power weapons, power ammo, and strong armor where placed in open space. This ensures a constant flow of players making themselves exposing themselves.
 ![image](https://user-images.githubusercontent.com/71472849/202061088-94ba1fc2-aef8-48e5-8384-787f889c0b71.png)
 ![image](https://user-images.githubusercontent.com/71472849/202061158-cc8c28de-6c82-4de2-96c4-4593f06d2bac.png)
+![image](https://user-images.githubusercontent.com/71472849/202063260-f28c745d-f168-44a1-9936-3e0de8534cd7.png)
+
 
 
 Health pickups are places near the edge of the map to give retreating players a boost that'll get them fighting again.
