@@ -11,4 +11,4 @@ In the first iteration, almost all of the falls dealt damage to the player. Addi
 
 However the data didn't tell the full story. I received additional feedback that movement wasn't happening quick enough. To iterate on this, I increased the speed of the Train to 500. Furthermore, there was a heavy implication that the gameplay could be more fun. There where not enough forms of unique movement. In this iteration, I address this by adding "Doors" (triggerable moving brushes) to the scene. 
 
-There where a lot of hallways that didn't feed into each other properly. For example, the staircase nexus section in iteration iteration. None of the doors in that room properly aligned. Instead of easily flowing from one room to another, players where getting caught up on walls unintentionally.
+There where a lot of hallways that didn't feed into each other properly. For example, the staircase nexus section in iteration iteration. None of the doors in that room properly aligned. Instead of easily flowing from one room to another, players where getting caught up on walls and falling unintentionally. In the next iteration, these issues must be addressed.
