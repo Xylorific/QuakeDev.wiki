@@ -5,7 +5,6 @@ This is DryDock, my multiplayer map made for the original Quake.
 Creating this map was a highly iterative process with several factors that needed to be balanced to create a satisfying product. First the map felt too small, then it felt too large, then it felt too open. Achieving just the right balance of cover with flow was a difficult process. Since most players instinctively go to bunny hoping, they needed to be guided by the map. To ensure this would happen, hallways where given standardized lengths. This lead to smooth surfaces acting almost as "gutters" for the player, guiding them like bowling balls along a desired path. That is mainly reserved for exterior sections of the map to allow the player to easily flow in circle around the map.
 
 ![image](https://user-images.githubusercontent.com/71472849/202060628-e0444226-703e-4d33-be70-3d5f178c6e04.png)
-![image](https://user-images.githubusercontent.com/71472849/202060672-88343765-c737-4f0e-88e1-70d356c58998.png)
 ![image](https://user-images.githubusercontent.com/71472849/202060699-73bac6dc-dd47-431d-a311-a4e01c52e753.png)
 
 
