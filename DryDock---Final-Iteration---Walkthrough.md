@@ -1,4 +1,5 @@
 This is DryDock, my multiplayer map made for the original Quake.
+![image](https://user-images.githubusercontent.com/71472849/204638393-ee1c2c83-5dd5-4cc7-89b7-a2f64d111844.png)
 
 ![image](https://user-images.githubusercontent.com/71472849/202058773-7ac1a1ec-602d-4e67-b343-24dda9a8d7c6.png)
 
