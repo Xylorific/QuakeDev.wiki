@@ -1,1 +1,1 @@
-Welcome to the QuakeDev wiki!
+Welcome to wiki that outlines Paul Baczek's process in creating the Multiplayer Quake Map, "Dry Dock."
