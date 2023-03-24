@@ -1,4 +1,4 @@
-This is the initial design for Dead Storage, a Quake deathmatch map for 2-4 players. The map is a dock used by demons who abducted people and use them as sacrifices at their temple. The initial idea was just "hell pirates," so most of the facility grew out from the top deck of the ship and the central dry dock.
+This is the initial design for Dry Dock, a Quake deathmatch map for 2-4 players. The map is a dock used by demons who abducted people and use them as sacrifices at their temple. The initial idea was just "hell pirates," so most of the facility grew out from the top deck of the ship and the central dry dock.
 
 The initial designs are too large, so some of the features need to be scaled back. There is too much open space as well. More close-quarters combat should be encouraged.
 
